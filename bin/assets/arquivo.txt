@@ -1,0 +1,10 @@
+Monitor,800.00
+Teclado,150.00
+Mouse,70.00
+Processador,1200.00
+Placa Mae,600.00
+Memoria RAM,300.00
+SSD,400.00
+Placa de Video,2500.00
+Fonte,350.00
+Gabinete,200.00
